@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NoteShare Platform</title>
+
+<style>
+    body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background: url("./bg.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+.navbar{
+background:#2c3e50;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar input{
+padding:6px;
+border-radius:4px;
+border:none;
+}
+
+.container{
+display:flex;
+}
+
+.sidebar{
+width:200px;
+background:#34495ed8;
+color:white;
+height:100vh;
+padding-top:20px;
+}
+
+.sidebar a{
+display:block;
+color:white;
+padding:12px;
+text-decoration:none;
+}
+
+.sidebar a:hover{
+background:#2c3e50;
+}
+
+.main{
+flex:1;
+padding:20px;
+}
+
+.note-card{
+background:rgba(255, 255, 255, 0.708);
+padding:15px;
+margin-bottom:15px;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+.note-card button{
+background:#3498db;
+border:none;
+color:white;
+padding:6px 10px;
+border-radius:4px;
+cursor:pointer;
+}
+
+.upload-box{
+background:rgba(255, 255, 255, 0.676);
+padding:20px;
+border-radius:8px;
+margin-top:20px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+.upload-box input,
+.upload-box textarea{
+width:100%;
+padding:8px;
+margin-top:8px;
+margin-bottom:12px;
+}
+
+.upload-box button{
+background:#27ae60;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>📚 NoteShare</h2>
+<input type="text" placeholder="Search notes...">
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<a href="#">🏠 Home</a>
+<a href="#">📁 Subjects</a>
+<a href="#">⭐ Favorites</a>
+<a href="#">📤 My Uploads</a>
+<a href="#">👥 Community</a>
+<a href="#">⚙ Settings</a>
+</div>
+
+<div class="main">
+
+<h2 style="color: white;">Recent Notes</h2>
+
+<div class="note-card">
+<h3>Data Structures Unit 1</h3>
+<p>Uploaded by satish kumar</p>
+<button>Download</button>
+</div>
+
+<div class="note-card">
+<h3>DBMS Complete Notes</h3>
+<p>Uploaded by satish</p>
+<button>Download</button>
+</div>
+
+<div class="note-card">
+<h3>Operating Systems Cheat Sheet</h3>
+<p>Uploaded by sunny</p>
+<button>Download</button>
+</div>
+
+<div class="upload-box">
+<h2>Upload Notes</h2>
+
+<label>Title</label>
+<input type="text">
+
+<label>Subject</label>
+<input type="text">
+
+<label>Description</label>
+<textarea rows="3"></textarea>
+
+<label>Upload File</label>
+<input type="file">
+
+<button>Upload Notes</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
