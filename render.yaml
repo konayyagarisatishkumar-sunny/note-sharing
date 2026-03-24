@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: noteshare-backend
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://sati:password12345@cluster0.mongodb.net/noteshare?retryWrites=true&w=majority
+      - key: PORT
+        value: 5000
+      - key: JWT_SECRET
+        value: noteshare_jwt_secret_key_2026_change_in_production
+      - key: NODE_ENV
+        value: production
+
+  - type: web
+    name: noteshare-frontend
+    env: node
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: cd frontend && npm start
+    envVars:
+      - key: REACT_APP_API_URL
+        value: https://noteshare-backend.onrender.com/api

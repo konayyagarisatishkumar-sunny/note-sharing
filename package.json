@@ -1,0 +1,23 @@
+{
+  "name": "noteshare-app",
+  "version": "1.0.0",
+  "description": "Full-stack login/signup application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "concurrently \"cd frontend && npm start\" \"cd backend && npm start\"",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "mongodb",
+    "authentication"
+  ],
+  "author": "Satish Sunny",
+  "license": "MIT"
+}
